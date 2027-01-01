@@ -20,7 +20,7 @@ x-locked-down: &locked-down
 
 services:
   postgres:
-    image: postgres:16-alpine
+    image: postgres:19-alpine
     restart: unless-stopped
     # The entrypoint starts as root to prepare the data directory, then drops
     # to the postgres user, so it keeps its default capabilities.
